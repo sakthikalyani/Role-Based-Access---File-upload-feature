@@ -220,3 +220,6 @@ app/temp_uploads/
 uploaded_documents/
 *.sqlite3
 *.bin
+app/chroma_db/
+scripts/chroma_db/
+chroma_db/
