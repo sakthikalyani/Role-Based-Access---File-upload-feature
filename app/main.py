@@ -9,9 +9,13 @@ import shutil
 from app.services.rag_service import rag_answer
 from app.services.document_processor import process_document, save_as_markdown
 from scripts.index_data import index_documents
+from app.log_metrics import log_metrics
 
 app = FastAPI()
 security = HTTPBasic()
+
+import json, time
+
 
 USERS_DB: Dict[str, Dict[str, str]] = {
     "Tony": {"password": "password123", "role": "engineering"},
@@ -49,14 +53,37 @@ class ChatRequest(BaseModel):
 
 @app.post("/chat")
 def chat(req: ChatRequest, user=Depends(authenticate)):
+    start = time.time()
     role = user["role"]
-    answer = rag_answer(req.message, role)
+
+    try:
+        answer = rag_answer(req.message, role)
+        status = "success"
+    except:
+        answer = "ERROR"
+        status = "error"
+
+    total_time = time.time() - start
+
+    # ✅ Log chat metrics
+    log_metrics({
+        "type": "chat",
+        "user": user["username"],
+        "role": role,
+        "query": req.message,
+        "status": status,
+        "response_time_sec": total_time
+    })
+
     return {"answer": answer}
+
 
 @app.post("/upload")
 async def upload_document(file: UploadFile = File(...), department: str = Form(...), user=Depends(authenticate)):
     if user["role"] != "c-level":
+        log_metrics({"type": "unauthorized_upload_attempt", "user": user["username"], "role": user["role"]})
         raise HTTPException(status_code=403, detail="Only c-level users can upload documents")
+
 
     try:
         dept_upload_dir = os.path.join(UPLOAD_BASE_DIR, department)

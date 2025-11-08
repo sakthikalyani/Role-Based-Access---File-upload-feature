@@ -6,6 +6,7 @@ from openai import OpenAI
 from langchain_openai import ChatOpenAI
 from langchain_experimental.agents.agent_toolkits import create_pandas_dataframe_agent
 import pandas as pd
+from app.log_metrics import log_metrics
 
 # -------------------- Setup --------------------
 load_dotenv()
@@ -86,7 +87,9 @@ def rag_answer(query: str, role: str) -> str:
 
     # ================== STEP 1: ALWAYS QUERY CHROMA DB FIRST ==================
     print("📚 STEP 1: Querying ChromaDB for embedded documents...")
-    
+    import time
+    retrieve_start = time.time()
+
     query_embed = get_openai_embedding(query)
     
     if role == "c-level":
@@ -99,7 +102,13 @@ def rag_answer(query: str, role: str) -> str:
             n_results=10,
             where={"role": role}
         )
-    
+    retrieve_time = time.time() - retrieve_start
+    log_metrics({
+    "type": "retrieval",
+    "role": role,
+    "query": query,
+    "retrieval_latency_sec": retrieve_time
+})
     print(f"   → Found {len(results['documents'][0]) if results['documents'] else 0} document chunks")
     
     has_chroma_results = (

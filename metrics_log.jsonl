@@ -1,0 +1,32 @@
+{"type": "retrieval", "role": "engineering", "query": "Explain about the Software Development Lifecycle", "retrieval_latency_sec": 2.6753947734832764}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "Explain about the Software Development Lifecycle", "status": "success", "response_time_sec": 9.762523889541626}
+{"type": "retrieval", "role": "engineering", "query": "Brief points on git workflow", "retrieval_latency_sec": 1.4940786361694336}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "Brief points on git workflow", "status": "success", "response_time_sec": 5.90123724937439}
+{"type": "retrieval", "role": "hr", "query": "what is my jiob", "retrieval_latency_sec": 4.2519612312316895}
+{"type": "chat", "user": "Natasha", "role": "hr", "query": "what is my jiob", "status": "success", "response_time_sec": 10.105334043502808}
+{"type": "retrieval", "role": "engineering", "query": "what is igital Personal Data Protection Act, 2023 ", "retrieval_latency_sec": 1.0699317455291748}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "what is igital Personal Data Protection Act, 2023 ", "status": "success", "response_time_sec": 3.303283452987671}
+{"type": "retrieval", "role": "engineering", "query": "what are the keys included in igital Personal Data Protection Act, 2023 ", "retrieval_latency_sec": 0.6663181781768799}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "what are the keys included in igital Personal Data Protection Act, 2023 ", "status": "success", "response_time_sec": 2.5308663845062256}
+{"type": "retrieval", "role": "engineering", "query": "what is Year-Over-Year (YoY) Analysis:", "retrieval_latency_sec": 1.1212894916534424}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "what is Year-Over-Year (YoY) Analysis:", "status": "success", "response_time_sec": 2.782299041748047}
+{"type": "retrieval", "role": "c-level", "query": "Explain the Expense Breakdown by Category", "retrieval_latency_sec": 1.5642263889312744}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "Explain the Expense Breakdown by Category", "status": "success", "response_time_sec": 5.26331353187561}
+{"type": "retrieval", "role": "c-level", "query": "Explain Expense Breakdown by Category", "retrieval_latency_sec": 2.323166847229004}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "Explain Expense Breakdown by Category", "status": "success", "response_time_sec": 5.841617584228516}
+{"type": "retrieval", "role": "finance", "query": "What are the Employee Benefits", "retrieval_latency_sec": 0.8444576263427734}
+{"type": "chat", "user": "Sam", "role": "finance", "query": "What are the Employee Benefits", "status": "success", "response_time_sec": 3.5596108436584473}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "how are you", "status": "error", "response_time_sec": 2.5033950805664062e-05}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "finance summary", "status": "error", "response_time_sec": 2.1696090698242188e-05}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "fiannace summary", "status": "error", "response_time_sec": 1.1205673217773438e-05}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "finance summary", "status": "error", "response_time_sec": 1.9311904907226562e-05}
+{"type": "retrieval", "role": "c-level", "query": "want to know about Vendor Services", "retrieval_latency_sec": 2.5370800495147705}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "want to know about Vendor Services", "status": "success", "response_time_sec": 5.35730242729187}
+{"type": "retrieval", "role": "c-level", "query": "want to know about Vendor Services\n\n", "retrieval_latency_sec": 1.9846856594085693}
+{"type": "chat", "user": "Peter", "role": "c-level", "query": "want to know about Vendor Services\n\n", "status": "success", "response_time_sec": 5.942478179931641}
+{"type": "retrieval", "role": "engineering", "query": "want to know about Vendor Services\n", "retrieval_latency_sec": 1.514146327972412}
+{"type": "chat", "user": "Tony", "role": "engineering", "query": "want to know about Vendor Services\n", "status": "success", "response_time_sec": 3.1988131999969482}
+{"type": "retrieval", "role": "finance", "query": "want to know about Quarterly Expense Breakdown", "retrieval_latency_sec": 3.8359930515289307}
+{"type": "chat", "user": "Sam", "role": "finance", "query": "want to know about Quarterly Expense Breakdown", "status": "success", "response_time_sec": 6.3485894203186035}
+{"type": "retrieval", "role": "finance", "query": "for 2024 , with robust revenue growth and operational efficiency.what are the  Key financial highlights?", "retrieval_latency_sec": 2.40786075592041}
+{"type": "chat", "user": "Sam", "role": "finance", "query": "for 2024 , with robust revenue growth and operational efficiency.what are the  Key financial highlights?", "status": "success", "response_time_sec": 7.803997993469238}
