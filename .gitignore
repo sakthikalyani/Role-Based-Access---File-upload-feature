@@ -223,3 +223,6 @@ uploaded_documents/
 app/chroma_db/
 scripts/chroma_db/
 chroma_db/
+app/chroma_db/
+scripts/chroma_db/
+chroma_db/
